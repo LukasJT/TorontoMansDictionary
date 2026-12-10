@@ -692,6 +692,58 @@
   ]
  },
  {
+  "slug": "how-to-write-toronto-slang-dialogue",
+  "h1": "How to Write Toronto Slang Dialogue",
+  "cat": "start",
+  "words": [
+   "ahlie",
+   "bare",
+   "deadass",
+   "mad",
+   "mans",
+   "miskeen",
+   "no-cap",
+   "opps",
+   "styll",
+   "t-dot",
+   "the-six",
+   "wallahi"
+  ]
+ },
+ {
+  "slug": "toronto-slang-for-americans",
+  "h1": "Toronto Slang for Americans",
+  "cat": "start",
+  "words": [
+   "ahlie",
+   "bands",
+   "bare",
+   "big-up",
+   "bredren",
+   "deadass",
+   "drip",
+   "flex",
+   "gwap",
+   "leng",
+   "llow-it",
+   "long",
+   "mad",
+   "man-dem",
+   "mans",
+   "nize",
+   "no-cap",
+   "peak",
+   "peng",
+   "racks",
+   "styll",
+   "the-six",
+   "ting",
+   "wagwan",
+   "wallahi",
+   "wasteman"
+  ]
+ },
+ {
   "slug": "how-to-use-mans",
   "h1": "How to Use \"Mans\"",
   "cat": "words",
@@ -746,7 +798,10 @@
   "h1": "How to Use \"Styll\"",
   "cat": "words",
   "words": [
-   "styll"
+   "deadass",
+   "for-tru",
+   "styll",
+   "wallahi"
   ]
  },
  {
@@ -944,6 +999,7 @@
   "words": [
    "big-up",
    "bless-up",
+   "good-looks",
    "nuff-respect"
   ]
  },
@@ -1221,6 +1277,7 @@
   "h1": "How to Use \"Yeerrrttttt\"",
   "cat": "words",
   "words": [
+   "hooooly",
    "we-the-north",
    "yeerrrttttt"
   ]
@@ -1775,6 +1832,74 @@
   ]
  },
  {
+  "slug": "toronto-slang-for-love-and-relationships",
+  "h1": "Toronto Slang for Love and Relationships",
+  "cat": "lists",
+  "words": [
+   "buff",
+   "dry",
+   "gyal",
+   "leng",
+   "link-up",
+   "llow-it",
+   "peak",
+   "peng",
+   "pull-up",
+   "ting"
+  ]
+ },
+ {
+  "slug": "toronto-slang-for-school",
+  "h1": "Toronto School Slang",
+  "cat": "lists",
+  "words": [
+   "cheesed",
+   "dry",
+   "long",
+   "mans",
+   "peak",
+   "styll",
+   "wagwan",
+   "wallahi"
+  ]
+ },
+ {
+  "slug": "toronto-slang-for-feelings-and-emotions",
+  "h1": "Toronto Slang for Feelings and Emotions",
+  "cat": "lists",
+  "words": [
+   "big-up",
+   "blessed",
+   "cheesed",
+   "extra",
+   "hooooly",
+   "irie",
+   "llow-it",
+   "maaarved",
+   "miskeen",
+   "nize",
+   "peak",
+   "safe",
+   "say-less",
+   "weak",
+   "yeerrrttttt"
+  ]
+ },
+ {
+  "slug": "toronto-slang-for-work-and-hustle",
+  "h1": "Toronto Slang for Work and the Hustle",
+  "cat": "lists",
+  "words": [
+   "bag",
+   "big-up",
+   "cheesed",
+   "gwap",
+   "long",
+   "nuff-respect",
+   "peak"
+  ]
+ },
+ {
   "slug": "toronto-slang-vs-london-slang",
   "h1": "Toronto Slang vs London Slang",
   "cat": "compare",
@@ -2089,6 +2214,27 @@
   "cat": "compare",
   "words": [
    "chirping"
+  ]
+ },
+ {
+  "slug": "toronto-slang-vs-montreal-slang",
+  "h1": "Toronto Slang vs Montreal Slang",
+  "cat": "compare",
+  "words": [
+   "ahlie",
+   "bare",
+   "drip",
+   "flex",
+   "gwap",
+   "mans",
+   "miskeen",
+   "nize",
+   "no-cap",
+   "peak",
+   "peng",
+   "styll",
+   "wagwan",
+   "wallahi"
   ]
  },
  {
@@ -2616,7 +2762,9 @@
   "slug": "toronto-slang-and-cultural-appropriation",
   "h1": "Toronto Slang and Cultural Appropriation",
   "cat": "culture",
-  "words": []
+  "words": [
+   "wallahi"
+  ]
  },
  {
   "slug": "toronto-hip-hop-and-slang",
@@ -2833,6 +2981,106 @@
   ]
  },
  {
+  "slug": "toronto-slang-timeline",
+  "h1": "A Timeline of Toronto Slang",
+  "cat": "culture",
+  "words": [
+   "ahlie",
+   "big-up",
+   "bredren",
+   "deadass",
+   "drip",
+   "gyal",
+   "hogtown",
+   "irie",
+   "man-dem",
+   "mans",
+   "miskeen",
+   "nize",
+   "no-cap",
+   "opp-block",
+   "opps",
+   "ovo",
+   "styll",
+   "t-dot",
+   "the-six",
+   "ting",
+   "wagwan",
+   "wallahi",
+   "we-the-north",
+   "youts"
+  ]
+ },
+ {
+  "slug": "the-history-of-the-word-mans",
+  "h1": "The History of \"Mans\"",
+  "cat": "culture",
+  "words": [
+   "bredren",
+   "brodie",
+   "fam",
+   "man-dem",
+   "mans"
+  ]
+ },
+ {
+  "slug": "should-brands-use-toronto-slang",
+  "h1": "Should Brands Use Toronto Slang?",
+  "cat": "culture",
+  "words": [
+   "ahlie",
+   "mans",
+   "styll",
+   "the-401",
+   "the-six",
+   "wagwan"
+  ]
+ },
+ {
+  "slug": "understanding-toronto-rap-lyrics",
+  "h1": "Understanding Toronto Rap Lyrics",
+  "cat": "culture",
+  "words": [
+   "416",
+   "905",
+   "ahlie",
+   "bag",
+   "bands",
+   "bare",
+   "big-up",
+   "bredren",
+   "drip",
+   "flex",
+   "gwap",
+   "jane-and-finch",
+   "malvern",
+   "man-dem",
+   "mans",
+   "opp-block",
+   "opps",
+   "ovo",
+   "patty",
+   "peak",
+   "racks",
+   "red-rocket",
+   "rexdale",
+   "roti",
+   "scarbs",
+   "styll",
+   "t-dot",
+   "the-401",
+   "the-dot",
+   "the-dvp",
+   "the-gardiner",
+   "the-six",
+   "ting",
+   "wagwan",
+   "wallahi",
+   "we-the-north",
+   "youts"
+  ]
+ },
+ {
   "slug": "416-vs-905",
   "h1": "416 vs 905",
   "cat": "places",
@@ -2882,6 +3130,9 @@
   "h1": "How Torontonians Talk About Highways",
   "cat": "places",
   "words": [
+   "cheesed",
+   "long",
+   "peak",
    "the-401",
    "the-dvp",
    "the-gardiner"
@@ -2923,6 +3174,7 @@
   "h1": "Jane and Finch and Toronto Slang",
   "cat": "places",
   "words": [
+   "endz",
    "jane-and-finch",
    "up-top"
   ]
