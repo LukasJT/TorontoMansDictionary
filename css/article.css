@@ -181,3 +181,33 @@ article em { color: var(--text); }
 .faq-item p {
   margin: 0;
 }
+
+/* ---------- Learn Toronto Slang articles ---------- */
+.learn-meta { font-size: 0.82rem; color: var(--text-faint); margin: 10px 0 0; }
+.learn-toc { background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 16px 20px; margin: 24px 0; }
+.learn-toc p { margin: 0 0 8px; font-weight: 700; font-size: 0.9rem; }
+.learn-toc ol { margin: 0; padding-left: 20px; font-size: 0.92rem; line-height: 1.7; }
+.learn-callout { border-left: 3px solid var(--red); background: var(--card); padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 22px 0; }
+.learn-callout p { margin: 0; }
+.learn-dialogue { background: var(--card); border: 1px solid var(--card-border); border-radius: 12px; padding: 14px 18px; margin: 20px 0; }
+.learn-dialogue p { margin: 6px 0; }
+.learn-dialogue strong { color: var(--text); }
+.learn-table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 0.92rem; }
+.learn-table th, .learn-table td { border-bottom: 1px solid var(--card-border); padding: 9px 8px; text-align: left; vertical-align: top; }
+.learn-table th { color: var(--text); font-weight: 700; }
+.learn-faq details { border-bottom: 1px solid var(--card-border); padding: 12px 0; }
+.learn-faq summary { cursor: pointer; font-weight: 700; color: var(--text); }
+.learn-faq details p { margin: 10px 0 0; }
+.learn-related { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 16px 0; }
+.learn-related a { display: block; background: var(--card); border: 1px solid var(--card-border); border-radius: 10px; padding: 14px; color: var(--text); font-weight: 600; font-size: 0.92rem; line-height: 1.35; }
+.learn-related a:hover { border-color: var(--red); text-decoration: none; }
+.learn-related a span { display: block; font-weight: 400; color: var(--text-dim); font-size: 0.8rem; margin-top: 4px; }
+.learn-promo { margin: 40px 0; }
+.learn-promo h2 { margin-bottom: 6px; }
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.learn-glossary{margin:2rem 0}
+.learn-gloss-item{border-left:3px solid var(--accent,#c8102e);padding:.25rem 0 .25rem 1rem;margin:1rem 0}
+.learn-gloss-item h3{margin:0 0 .35rem}
+.learn-gloss-item p{margin:.3rem 0}
+.learn-gloss-ex{font-style:italic}
+.learn-gloss-meta{font-size:.9em;opacity:.8}

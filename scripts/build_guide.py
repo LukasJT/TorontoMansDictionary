@@ -36,47 +36,27 @@ def commons(filename):
 
 
 def ad_leaderboard():
-    return f'''<div class="ad-block">
-      <p class="ad-caption">Advertisement</p>
-      <div class="ad-row">
-        <div class="house-ad-slot"></div>
-        <div class="ad-unit" data-ad="leaderboard" style="width:728px;height:90px">
-          <script>
-            atOptions = {{
-              'key' : '{AD_LEADERBOARD_KEY}',
-              'format' : 'iframe',
-              'height' : 90,
-              'width' : 728,
-              'params' : {{}}
-            }};
-          </script>
-          <script src="https://www.highperformanceformat.com/{AD_LEADERBOARD_KEY}/invoke.js"></script>
-        </div>
-        <div class="house-ad-slot"></div>
-      </div>
-    </div>'''
+    # Responsive: js/adslot.js serves 728x90 on desktop, 320x50 on phones.
+    return '<script>tmdAd("banner")</script>'
 
 
 def ad_rectangle():
-    return f'''<div class="ad-block">
-      <p class="ad-caption">Advertisement</p>
-      <div class="ad-row">
-        <div class="house-ad-slot"></div>
-        <div class="ad-unit" data-ad="rectangle" style="width:300px;height:250px">
-          <script>
-            atOptions = {{
-              'key' : '{AD_RECTANGLE_KEY}',
-              'format' : 'iframe',
-              'height' : 250,
-              'width' : 300,
-              'params' : {{}}
-            }};
-          </script>
-          <script src="https://www.highperformanceformat.com/{AD_RECTANGLE_KEY}/invoke.js"></script>
-        </div>
-        <div class="house-ad-slot"></div>
-      </div>
-    </div>'''
+    return '<script>tmdAd("rect")</script>'
+
+
+def ad_slot(kind):
+    return f'<script>tmdAd("{kind}")</script>'
+
+
+def with_inline_ads(body_html, every=3):
+    """Drop a 300x250 before every `every`-th h2 of a long article body."""
+    parts = body_html.split("<h2")
+    out = parts[0]
+    for n, part in enumerate(parts[1:], start=1):
+        if n % every == 0:
+            out += ad_rectangle() + chr(10) + "      "
+        out += "<h2" + part
+    return out
 
 
 def figure(filename, alt, credit, eager=False):
@@ -12178,6 +12158,7 @@ def build_page(page, all_pages):
 <meta name="theme-color" content="#101114">
 <link rel="preconnect" href="https://www.highperformanceformat.com">
 <link rel="preconnect" href="https://commons.wikimedia.org">
+<script src="../js/adslot.js"></script>
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Toronto Mans Dictionary">
@@ -12236,12 +12217,14 @@ def build_page(page, all_pages):
       <a href="../trivia-quiz.html">Trivia</a>
       <a href="../history.html">Slang History</a>
       <a href="index.html" class="active">Guide</a>
+      <a href="../learn/index.html">Learn</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
   </div>
 </header>
 
 <main class="article-page">
+  {ad_slot("rail")}
   <div class="wrap article-wrap">
 
     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -12259,15 +12242,17 @@ def build_page(page, all_pages):
 
       {ad_leaderboard()}
 
-      {body_html}
+      {with_inline_ads(body_html)}
 
-      {ad_rectangle()}
+      {ad_slot("native")}
 
       <h2>Sources</h2>
       <ul class="source-list">
 {sources_html}
       </ul>
       {related_html}
+
+      {ad_rectangle()}
 
       {continue_reading_html}
 
@@ -12292,6 +12277,7 @@ def build_page(page, all_pages):
       <a href="../all-words.html">All Words</a>
       <a href="../neighbourhoods.html">Slang By Neighbourhood</a>
       <a href="index.html">Toronto Guide</a>
+      <a href="../learn/index.html">Slang Guides</a>
     </nav>
     <div class="footer-inner">
       <p>Toronto Mans Dictionary — an independent, fan-made reference. Not affiliated with Urban Dictionary, the City of Toronto, or the TTC.</p>
@@ -12658,6 +12644,7 @@ def build_hub(all_pages):
 <meta name="theme-color" content="#101114">
 <link rel="preconnect" href="https://www.highperformanceformat.com">
 <link rel="preconnect" href="https://commons.wikimedia.org">
+<script src="../js/adslot.js"></script>
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Toronto Mans Dictionary">
@@ -12711,12 +12698,14 @@ def build_hub(all_pages):
       <a href="../trivia-quiz.html">Trivia</a>
       <a href="../history.html">Slang History</a>
       <a href="index.html" class="active">Guide</a>
+      <a href="../learn/index.html">Learn</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
   </div>
 </header>
 
 <main class="article-page">
+  {ad_slot("rail")}
   <div class="wrap article-wrap">
 
     <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -12737,6 +12726,8 @@ def build_hub(all_pages):
     </nav>
 
 {sections}
+
+    {ad_slot("native")}
 
     <div class="article-cta">
       <a class="btn-ghost" href="../history.html">Read the history of Toronto slang →</a>
@@ -12770,6 +12761,7 @@ def build_hub(all_pages):
       <a href="../all-words.html">All Words</a>
       <a href="../neighbourhoods.html">Slang By Neighbourhood</a>
       <a href="index.html">Toronto Guide</a>
+      <a href="../learn/index.html">Slang Guides</a>
     </nav>
     <div class="footer-inner">
       <p>Toronto Mans Dictionary — an independent, fan-made reference. Not affiliated with Urban Dictionary, the City of Toronto, or the TTC.</p>

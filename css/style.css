@@ -901,3 +901,16 @@ a:hover { text-decoration: underline; }
   .hero { min-height: 92vh; }
   .learn-more-grid { grid-template-columns: 1fr; }
 }
+
+/* ---------- Responsive ad slots (js/adslot.js) ---------- */
+.ad-rail {
+  position: fixed;
+  top: 110px;
+  left: calc(50% + 404px);
+  width: 160px;
+  z-index: 5;
+}
+.ad-rail .ad-block { margin: 0; }
+.ad-inline { margin: 34px auto; }
+.ad-native { margin: 34px auto; }
+.ad-unit { max-width: 100%; }

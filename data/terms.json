@@ -909,5 +909,48 @@
     "example": "\"You're so extra, Scarbs ain't even that bad.\"",
     "sourceUrl": "https://www.narcity.com/toronto/toronto-slang-words",
     "sourceLabel": "Narcity — \"Toronto Slang: The Ultimate Guide For Everyday Situations\""
+  },
+  {
+    "term": "Say Less",
+    "slug": "say-less",
+    "categories": [
+      "Talk & Fillers",
+      "Hype & Approval"
+    ],
+    "origin": "North American hip-hop slang, everyday in the GTA",
+    "definition": "\"You don't need to say anything else — I'm in.\" An instant yes to a plan or suggestion, meaning you've already been convinced.",
+    "example": "\"Patties after class?\" \"Say less.\""
+  },
+  {
+    "term": "Reach",
+    "slug": "reach",
+    "categories": [
+      "Getting Around",
+      "Talk & Fillers"
+    ],
+    "origin": "Caribbean, South Asian and West African Englishes, common in Multicultural Toronto English",
+    "definition": "To arrive at or come to a place. \"Reach the function\" means come to the party; \"I'll reach in ten\" means I'll be there in ten minutes.",
+    "example": "\"You reaching the function tonight or what?\""
+  },
+  {
+    "term": "Pull Up",
+    "slug": "pull-up",
+    "categories": [
+      "Getting Around",
+      "People & Respect"
+    ],
+    "origin": "Hip-hop and Caribbean-influenced street slang, everyday GTA usage",
+    "definition": "To show up or come through somewhere, usually on short notice. Also used as an invitation: \"pull up\" = come over.",
+    "example": "\"Bare people are at the park, pull up.\""
+  },
+  {
+    "term": "Good Looks",
+    "slug": "good-looks",
+    "categories": [
+      "People & Respect"
+    ],
+    "origin": "Short for \"good looking out,\" common across North American slang and everyday in Toronto",
+    "definition": "\"Thanks for looking out for me.\" A quick, sincere thank-you for a favour, a heads-up or a tip.",
+    "example": "\"Told you the subway was down, take the bus.\" \"Good looks.\""
   }
 ]
