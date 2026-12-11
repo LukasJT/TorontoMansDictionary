@@ -1,0 +1,47 @@
+/* Translator + flashcards */
+.tr-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 20px 0 12px; }
+.tr-tab { background: var(--card); color: var(--text-dim); border: 1px solid var(--card-border); border-radius: 999px; padding: 9px 16px; font: inherit; font-weight: 600; cursor: pointer; }
+.tr-tab.active { background: var(--red); border-color: var(--red); color: #fff; }
+.tr-panel { margin-bottom: 24px; }
+.tr-label { display: block; font-weight: 700; margin: 8px 0 6px; }
+.tr-input { width: 100%; box-sizing: border-box; background: var(--bg-alt); color: var(--text); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 12px 14px; font: inherit; font-size: 1rem; line-height: 1.5; resize: vertical; }
+.tr-input:focus { outline: 2px solid var(--focus); outline-offset: 1px; }
+.tr-examples { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 10px 0; font-size: 0.9rem; color: var(--text-dim); }
+.tr-examples button { cursor: pointer; font: inherit; font-size: 0.85rem; }
+.tr-output { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 14px 16px; min-height: 60px; line-height: 1.7; font-size: 1.05rem; overflow-wrap: anywhere; }
+.tr-empty { color: var(--text-faint); }
+.tr-hit { background: rgba(224, 38, 63, 0.18); border-bottom: 2px solid var(--red); color: var(--text); padding: 0 2px; border-radius: 3px; text-decoration: none; }
+.tr-hit.tr-maybe { background: rgba(242, 183, 5, 0.14); border-bottom-color: var(--gold); }
+.tr-hit:hover { text-decoration: none; background: rgba(224, 38, 63, 0.32); }
+.tr-swap { background: rgba(224, 38, 63, 0.2); color: var(--text); border-radius: 3px; padding: 0 3px; font-weight: 600; }
+.tr-list { margin-top: 14px; }
+.tr-list h3 { margin: 0 0 8px; }
+.tr-def { border-left: 3px solid var(--red); padding: 4px 0 4px 12px; margin: 10px 0; }
+.tr-def p { margin: 4px 0; }
+.tr-ex { font-style: italic; color: var(--text-dim); }
+.tr-note { color: var(--gold); font-size: 0.85rem; }
+.tr-disclaimer { font-size: 0.9rem; color: var(--text-dim); }
+
+.fc-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 16px 0; }
+.fc-controls select { background: var(--bg-alt); color: var(--text); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 8px 10px; font: inherit; }
+.fc-progress { color: var(--text-dim); font-size: 0.92rem; margin-left: auto; }
+.fc-bar { height: 6px; background: var(--card-border); border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+.fc-bar span { display: block; height: 100%; width: 0; background: var(--red); transition: width .25s; }
+.fc-stage { perspective: 1200px; }
+.fc-card { position: relative; width: 100%; min-height: 280px; cursor: pointer; transform-style: preserve-3d; transition: transform .45s; border: 0; padding: 0; background: none; font: inherit; color: inherit; text-align: center; }
+.fc-card.flipped { transform: rotateY(180deg); }
+.fc-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius-lg); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; }
+.fc-back { transform: rotateY(180deg); text-align: left; align-items: flex-start; justify-content: flex-start; overflow-y: auto; }
+.fc-term { font-size: clamp(2rem, 7vw, 3.2rem); font-weight: 800; margin: 0; line-height: 1.1; }
+.fc-hint { color: var(--text-faint); font-size: 0.9rem; margin-top: 14px; }
+.fc-cat { color: var(--gold); font-size: 0.8rem; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 10px; font-weight: 700; }
+.fc-def { font-size: 1.08rem; line-height: 1.55; margin: 0 0 10px; }
+.fc-ex { font-style: italic; color: var(--text-dim); margin: 0 0 10px; }
+.fc-origin { font-size: 0.88rem; color: var(--text-faint); margin: 0; }
+.fc-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 16px 0 6px; }
+.fc-actions button { cursor: pointer; }
+.fc-btn-know { border-color: #2e9e5b !important; }
+.fc-btn-learn { border-color: var(--gold) !important; }
+.fc-done { text-align: center; padding: 30px 10px; }
+.fc-keys { text-align: center; color: var(--text-faint); font-size: 0.85rem; }
+@media (max-width: 600px) { .fc-progress { margin-left: 0; width: 100%; } .fc-card { min-height: 320px; } }

@@ -249,6 +249,7 @@ def header(active_learn=True):
     <nav class="header-nav">
       <a href="../index.html#browse">Browse</a>
       <a href="index.html"{' class="active"' if active_learn else ''}>Learn</a>
+      <a href="../translator.html">Translator</a>
       <a href="../wordle.html">Torontle</a>
       <a href="../quiz.html">Quiz</a>
       <a href="../history.html">Slang History</a>
@@ -270,6 +271,8 @@ FOOTER = '''<footer class="site-footer">
       <a href="../history.html">Slang History</a>
       <a href="../faq.html">FAQ</a>
       <a href="../all-words.html">All Words</a>
+      <a href="../translator.html">Translator</a>
+      <a href="../flashcards.html">Flashcards</a>
       <a href="../neighbourhoods.html">Slang By Neighbourhood</a>
       <a href="../guide/index.html">Toronto Guide</a>
     </nav>

@@ -327,6 +327,7 @@ def build_word_page(term, all_terms):
       <a href="../history.html">Slang History</a>
       <a href="../guide/index.html">Guide</a>
       <a href="../learn/index.html">Learn</a>
+      <a href="../translator.html">Translator</a>
       <a href="../faq.html">FAQ</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
@@ -386,8 +387,10 @@ def build_word_page(term, all_terms):
       <a href="../history.html">Slang History</a>
       <a href="../guide/index.html">Guide</a>
       <a href="../learn/index.html">Learn</a>
+      <a href="../translator.html">Translator</a>
       <a href="../faq.html">FAQ</a>
       <a href="../all-words.html">All Words</a>
+      <a href="../flashcards.html">Flashcards</a>
       <a href="../neighbourhoods.html">Neighbourhoods</a>
     </nav>
     <div class="footer-inner">
@@ -485,6 +488,7 @@ def build_category_page(cat, cat_terms, all_categories):
       <a href="../history.html">Slang History</a>
       <a href="../guide/index.html">Guide</a>
       <a href="../learn/index.html">Learn</a>
+      <a href="../translator.html">Translator</a>
       <a href="../faq.html">FAQ</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
@@ -541,8 +545,10 @@ def build_category_page(cat, cat_terms, all_categories):
       <a href="../history.html">Slang History</a>
       <a href="../guide/index.html">Guide</a>
       <a href="../learn/index.html">Learn</a>
+      <a href="../translator.html">Translator</a>
       <a href="../faq.html">FAQ</a>
       <a href="../all-words.html">All Words</a>
+      <a href="../flashcards.html">Flashcards</a>
       <a href="../neighbourhoods.html">Neighbourhoods</a>
     </nav>
     <div class="footer-inner">
@@ -617,6 +623,7 @@ def build_all_words_page(terms):
       <a href="history.html">Slang History</a>
       <a href="guide/index.html">Guide</a>
       <a href="learn/index.html">Learn</a>
+      <a href="translator.html">Translator</a>
       <a href="faq.html">FAQ</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
@@ -663,8 +670,10 @@ def build_all_words_page(terms):
       <a href="history.html">Slang History</a>
       <a href="guide/index.html">Guide</a>
       <a href="learn/index.html">Learn</a>
+      <a href="translator.html">Translator</a>
       <a href="faq.html">FAQ</a>
       <a href="all-words.html">All Words</a>
+      <a href="flashcards.html">Flashcards</a>
       <a href="neighbourhoods.html">Neighbourhoods</a>
     </nav>
     <div class="footer-inner">
@@ -702,6 +711,8 @@ def build_sitemap(terms, categories):
         (f"{SITE_URL}/history.html", "monthly", "0.7"),
         (f"{SITE_URL}/faq.html", "monthly", "0.7"),
         (f"{SITE_URL}/all-words.html", "weekly", "0.7"),
+        (f"{SITE_URL}/translator.html", "monthly", "0.8"),
+        (f"{SITE_URL}/flashcards.html", "monthly", "0.7"),
     ]
     if NEIGHBOURHOODS_PATH.exists():
         urls.append((f"{SITE_URL}/neighbourhoods.html", "monthly", "0.7"))

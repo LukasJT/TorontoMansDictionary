@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toronto Slang Flashcards: Learn Every 6ix Word Fast</title>
+<meta name="description" content="Free Toronto slang flashcards. Flip through every word in the Toronto Mans Dictionary — mans, ahlie, styll, wallahi, peak and more — track what you know and learn the rest.">
+<meta name="keywords" content="toronto slang flashcards, learn toronto slang, toronto slang practice, mte flashcards, 6ix slang study">
+<link rel="canonical" href="https://torontomansdictionary.com/flashcards.html">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#101114">
+<link rel="preconnect" href="https://www.highperformanceformat.com">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toronto Mans Dictionary">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="Toronto Slang Flashcards">
+<meta property="og:description" content="Flip through every Toronto slang word and track what you know.">
+<meta property="og:url" content="https://torontomansdictionary.com/flashcards.html">
+<meta property="og:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Toronto-CN-tower-and-Canadian-flag-skyline.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Toronto Slang Flashcards">
+<meta name="twitter:description" content="Learn every Toronto slang word with free flashcards.">
+<meta name="twitter:image" content="https://commons.wikimedia.org/wiki/Special:FilePath/Toronto-CN-tower-and-Canadian-flag-skyline.jpg">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍁</text></svg>">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/article.css">
+<link rel="stylesheet" href="css/tools.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Toronto Slang Flashcards",
+  "url": "https://torontomansdictionary.com/flashcards.html",
+  "learningResourceType": "Flashcards",
+  "inLanguage": "en-CA",
+  "isAccessibleForFree": true,
+  "teaches": "Toronto slang (Multicultural Toronto English) vocabulary",
+  "description": "Interactive flashcards covering every word in the Toronto Mans Dictionary."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Dictionary", "item": "https://torontomansdictionary.com/index.html" },
+    { "@type": "ListItem", "position": 2, "name": "Flashcards", "item": "https://torontomansdictionary.com/flashcards.html" }
+  ]
+}
+</script>
+<script src="js/adslot.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">TO</span>
+      <span class="logo-text">Toronto Mans Dictionary</span>
+    </a>
+    <nav class="header-nav">
+      <a href="index.html#browse">Browse</a>
+      <a href="translator.html">Translator</a>
+      <a href="flashcards.html" class="active">Flashcards</a>
+      <a href="wordle.html">Torontle</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="learn/index.html">Learn</a>
+      <a href="guide/index.html">Guide</a>
+      <a href="faq.html">FAQ</a>
+      <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
+    </nav>
+  </div>
+</header>
+
+<main class="article-page">
+  <script>tmdAd("rail")</script>
+  <div class="wrap article-wrap">
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Dictionary</a> <span aria-hidden="true">/</span> <span>Flashcards</span>
+    </nav>
+
+    <header class="article-header">
+      <p class="hero-kicker">Study mode</p>
+      <h1>Toronto Slang Flashcards</h1>
+      <p class="article-dek">Every word in the dictionary as a flashcard. Tap to flip, mark what you know, and keep going until the whole 6ix vocabulary is yours. Progress saves on this device.</p>
+    </header>
+
+    <script>tmdAd("banner")</script>
+
+    <div class="fc-controls">
+      <label>Category <select id="fc-cat"><option value="all">All categories</option></select></label>
+      <label>Show <select id="fc-mode"><option value="learning">Still learning</option><option value="all">All cards</option></select></label>
+      <button type="button" class="btn-ghost" id="fc-shuffle">🔀 Shuffle</button>
+      <span class="fc-progress" id="fc-progress" aria-live="polite">Loading…</span>
+    </div>
+    <div class="fc-bar" aria-hidden="true"><span id="fc-bar-fill"></span></div>
+
+    <div class="fc-stage" id="fc-stage">
+      <button type="button" class="fc-card" id="fc-card" aria-label="Flashcard — tap to flip">
+        <span class="fc-face fc-front">
+          <span class="fc-term" id="fc-front-term">Loading…</span>
+          <span class="fc-hint">Tap to see the meaning</span>
+        </span>
+        <span class="fc-face fc-back">
+          <span class="fc-cat" id="fc-back-cat"></span>
+          <strong class="fc-def" id="fc-back-term" style="font-size:1.4rem"></strong>
+          <span class="fc-def" id="fc-back-def"></span>
+          <span class="fc-ex" id="fc-back-ex"></span>
+          <span class="fc-origin" id="fc-back-origin"></span>
+        </span>
+      </button>
+    </div>
+
+    <div class="fc-actions" id="fc-actions">
+      <button type="button" class="btn-ghost" id="fc-prev">← Back</button>
+      <button type="button" class="btn-ghost" id="fc-flip">Flip</button>
+      <button type="button" class="btn-ghost fc-btn-learn" id="fc-learn">Still learning</button>
+      <button type="button" class="btn-ghost fc-btn-know" id="fc-know">I know it ✓</button>
+      <a class="btn-ghost" id="fc-back-link" href="all-words.html">Full entry →</a>
+    </div>
+    <p class="fc-keys">Keyboard: Space to flip · → I know it · ↓ still learning · ← back</p>
+
+    <div class="fc-done" id="fc-done" hidden>
+      <h2>Set complete 🔥</h2>
+      <p id="fc-done-text"></p>
+      <div class="fc-actions">
+        <button type="button" class="btn-ghost" id="fc-restart">Go again</button>
+        <a class="btn-ghost" href="quiz.html">Test yourself with the quiz →</a>
+        <button type="button" class="btn-ghost" id="fc-reset">Reset progress</button>
+      </div>
+    </div>
+
+    <script>tmdAd("rect")</script>
+
+    <section>
+      <h2>How to learn Toronto slang with flashcards</h2>
+      <ol>
+        <li><strong>Start with "Still learning."</strong> Cards you mark "I know it" drop out, so each round gets shorter.</li>
+        <li><strong>Go by category.</strong> Start with <a href="categories/talk-fillers.html">Talk &amp; Fillers</a> — words like <a href="words/ahlie.html">ahlie</a>, <a href="words/styll.html">styll</a> and <a href="words/wagwan.html">wagwan</a> — because you'll hear them most.</li>
+        <li><strong>Say the example out loud.</strong> Slang is about rhythm and tone, not just meaning. Our <a href="learn/toronto-slang-pronunciation-guide.html">pronunciation guide</a> helps.</li>
+        <li><strong>Read the guide for words you keep missing.</strong> Every word has a full entry, and many have a how-to-use guide — like <a href="learn/how-to-use-mans.html">how to use "mans"</a>.</li>
+        <li><strong>Test yourself.</strong> When the deck is empty, try the <a href="quiz.html">slang quiz</a> or a round of <a href="wordle.html">Torontle</a>.</li>
+      </ol>
+      <p>Want the fast track? Read <a href="learn/how-to-learn-toronto-slang-fast.html">how to learn Toronto slang fast</a> and keep the <a href="learn/toronto-slang-cheat-sheet.html">cheat sheet</a> open.</p>
+    </section>
+
+    <script>tmdAd("native")</script>
+
+    <div class="article-cta">
+      <a class="btn-ghost" href="translator.html">Decode a text with the translator →</a>
+      <a class="btn-ghost" href="all-words.html">See every word A–Z →</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <script>tmdAd("banner")</script>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html">Dictionary</a>
+      <a href="translator.html">Translator</a>
+      <a href="flashcards.html">Flashcards</a>
+      <a href="wordle.html">Torontle</a>
+      <a href="quiz.html">Quiz</a>
+      <a href="trivia-quiz.html">Trivia</a>
+      <a href="history.html">Slang History</a>
+      <a href="guide/index.html">Guide</a>
+      <a href="learn/index.html">Learn</a>
+      <a href="faq.html">FAQ</a>
+      <a href="all-words.html">All Words</a>
+      <a href="neighbourhoods.html">Neighbourhoods</a>
+    </nav>
+    <div class="footer-inner">
+      <p>Toronto Mans Dictionary — an independent, fan-made reference. Not affiliated with Urban Dictionary, the City of Toronto, or the TTC.</p>
+      <p><a href="SOURCES.md" target="_blank" rel="noopener">Sources &amp; photo credits</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/flashcards.js"></script>
+<script src="js/ads.js"></script>
+<script src="js/submit-modal.js"></script>
+</body>
+</html>

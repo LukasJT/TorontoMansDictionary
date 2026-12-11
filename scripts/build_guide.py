@@ -12218,6 +12218,7 @@ def build_page(page, all_pages):
       <a href="../history.html">Slang History</a>
       <a href="index.html" class="active">Guide</a>
       <a href="../learn/index.html">Learn</a>
+      <a href="../translator.html">Translator</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
   </div>
@@ -12278,6 +12279,8 @@ def build_page(page, all_pages):
       <a href="../neighbourhoods.html">Slang By Neighbourhood</a>
       <a href="index.html">Toronto Guide</a>
       <a href="../learn/index.html">Slang Guides</a>
+      <a href="../translator.html">Translator</a>
+      <a href="../flashcards.html">Flashcards</a>
     </nav>
     <div class="footer-inner">
       <p>Toronto Mans Dictionary — an independent, fan-made reference. Not affiliated with Urban Dictionary, the City of Toronto, or the TTC.</p>
@@ -12699,6 +12702,7 @@ def build_hub(all_pages):
       <a href="../history.html">Slang History</a>
       <a href="index.html" class="active">Guide</a>
       <a href="../learn/index.html">Learn</a>
+      <a href="../translator.html">Translator</a>
       <button type="button" class="btn-ghost" data-open-submit-modal>Submit a term</button>
     </nav>
   </div>
@@ -12762,6 +12766,8 @@ def build_hub(all_pages):
       <a href="../neighbourhoods.html">Slang By Neighbourhood</a>
       <a href="index.html">Toronto Guide</a>
       <a href="../learn/index.html">Slang Guides</a>
+      <a href="../translator.html">Translator</a>
+      <a href="../flashcards.html">Flashcards</a>
     </nav>
     <div class="footer-inner">
       <p>Toronto Mans Dictionary — an independent, fan-made reference. Not affiliated with Urban Dictionary, the City of Toronto, or the TTC.</p>

@@ -952,5 +952,325 @@
     "origin": "Short for \"good looking out,\" common across North American slang and everyday in Toronto",
     "definition": "\"Thanks for looking out for me.\" A quick, sincere thank-you for a favour, a heads-up or a tip.",
     "example": "\"Told you the subway was down, take the bus.\" \"Good looks.\""
+  },
+  {
+    "term": "On Job",
+    "slug": "on-job",
+    "categories": [
+      "Talk & Fillers"
+    ],
+    "origin": "Toronto youth slang",
+    "definition": "\"Seriously\" or \"for real.\" Used to stress that you mean what you're saying — a Toronto cousin of \"deadass\" and \"for tru.\"",
+    "example": "\"On job, I'm not going back to that restaurant.\""
+  },
+  {
+    "term": "Seen",
+    "slug": "seen",
+    "categories": [
+      "Talk & Fillers"
+    ],
+    "origin": "Jamaican Patois (\"seen?\" — \"understand?\")",
+    "definition": "\"Understood\" or \"I hear you.\" Can be a question (\"Seen?\" — you get me?) or a reply (\"Seen.\" — got it).",
+    "example": "\"Meet me at the station at six, seen? — Seen.\""
+  },
+  {
+    "term": "Ya Dun Know",
+    "slug": "ya-dun-know",
+    "categories": [
+      "Talk & Fillers"
+    ],
+    "origin": "Jamaican Patois (\"you done know\"), long-standing in Toronto speech",
+    "definition": "\"You already know.\" Confident agreement, or a way of saying something goes without saying.",
+    "example": "\"You coming to the game? — Ya dun know.\""
+  },
+  {
+    "term": "Gwan",
+    "slug": "gwan",
+    "categories": [
+      "Talk & Fillers"
+    ],
+    "origin": "Jamaican Patois (\"go on\")",
+    "definition": "\"Go on\" or \"go ahead\" — also part of wagwan (\"what's going on\"). \"Gwan then\" can mean \"go ahead, I dare you.\"",
+    "example": "\"Gwan, tell them what happened.\""
+  },
+  {
+    "term": "Jokes",
+    "slug": "jokes",
+    "categories": [
+      "Hype & Approval"
+    ],
+    "origin": "Shared with London slang",
+    "definition": "Funny. \"That's jokes\" means that's hilarious; \"he's jokes\" means he's a funny guy.",
+    "example": "\"Did you see his face when the streetcar left? That was jokes.\""
+  },
+  {
+    "term": "Facts",
+    "slug": "facts",
+    "categories": [
+      "Talk & Fillers"
+    ],
+    "origin": "North American hip-hop slang",
+    "definition": "\"True\" or \"I agree completely.\" A one-word endorsement of what someone just said.",
+    "example": "\"Leafs need a real goalie. — Facts.\""
+  },
+  {
+    "term": "Gassed",
+    "slug": "gassed",
+    "categories": [
+      "Hype & Approval"
+    ],
+    "origin": "Shared with UK and US slang",
+    "definition": "Hyped up, excited or flattered. \"Don't gas him\" means don't hype him up — his head will get too big.",
+    "example": "\"She's gassed about the concert tickets.\""
+  },
+  {
+    "term": "Cold",
+    "slug": "cold",
+    "categories": [
+      "Hype & Approval"
+    ],
+    "origin": "North American hip-hop slang",
+    "definition": "Impressive, extremely good. A cold play, a cold verse, a cold fit.",
+    "example": "\"That crossover was cold.\""
+  },
+  {
+    "term": "Pressed",
+    "slug": "pressed",
+    "categories": [
+      "Beef & Bad Vibes"
+    ],
+    "origin": "African American English, widespread online",
+    "definition": "Bothered, upset or stressed — often about something small. \"Why you so pressed?\"",
+    "example": "\"He's pressed because nobody replied in the group chat.\""
+  },
+  {
+    "term": "Cooked",
+    "slug": "cooked",
+    "categories": [
+      "Beef & Bad Vibes"
+    ],
+    "origin": "Internet and youth slang",
+    "definition": "In big trouble, finished, done for. Also used for being completely exhausted.",
+    "example": "\"Exam is tomorrow and I haven't started. I'm cooked.\""
+  },
+  {
+    "term": "Violated",
+    "slug": "violated",
+    "categories": [
+      "Beef & Bad Vibes"
+    ],
+    "origin": "Shared with London slang",
+    "definition": "Disrespected or embarrassed — someone crossed a line. Often used dramatically for small things.",
+    "example": "\"He ate my last patty. I feel violated.\""
+  },
+  {
+    "term": "Fumbled",
+    "slug": "fumbled",
+    "categories": [
+      "Beef & Bad Vibes"
+    ],
+    "origin": "From sports, now widespread youth slang",
+    "definition": "Lost a good opportunity — usually a good partner — through your own mistakes.",
+    "example": "\"She was the best thing that happened to him and he fumbled.\""
+  },
+  {
+    "term": "Curved",
+    "slug": "curved",
+    "categories": [
+      "Beef & Bad Vibes"
+    ],
+    "origin": "North American youth slang",
+    "definition": "Turned down or rejected, especially romantically.",
+    "example": "\"I asked for her number and got curved.\""
+  },
+  {
+    "term": "Wifey",
+    "slug": "wifey",
+    "categories": [
+      "People & Respect"
+    ],
+    "origin": "North American slang",
+    "definition": "A serious girlfriend — someone you see a future with, not a casual thing.",
+    "example": "\"That's not his ting, that's wifey.\""
+  },
+  {
+    "term": "Keener",
+    "slug": "keener",
+    "categories": [
+      "People & Respect"
+    ],
+    "origin": "Canadian English",
+    "definition": "An overly eager student or worker — the one who reminds the teacher about homework.",
+    "example": "\"Don't be a keener, she forgot about the quiz.\""
+  },
+  {
+    "term": "Yaar",
+    "slug": "yaar",
+    "categories": [
+      "People & Respect"
+    ],
+    "origin": "Hindi, Urdu and Punjabi (\"friend\"), common among South Asian Torontonians",
+    "definition": "\"Friend\" or \"buddy\" — also used like \"man\" for emphasis.",
+    "example": "\"Yaar, you have to try this butter chicken.\""
+  },
+  {
+    "term": "Double-Double",
+    "slug": "double-double",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Canadian English, from Tim Hortons",
+    "definition": "A coffee with two creams and two sugars. One of the most recognisably Canadian phrases.",
+    "example": "\"Medium double-double, please.\""
+  },
+  {
+    "term": "Timmies",
+    "slug": "timmies",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Canadian English",
+    "definition": "Tim Hortons, the Canadian coffee and doughnut chain founded in Hamilton, Ontario in 1964.",
+    "example": "\"Let's grab Timmies before practice.\""
+  },
+  {
+    "term": "Two-Four",
+    "slug": "two-four",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Canadian English",
+    "definition": "A case of 24 beers. Also gives Victoria Day weekend its nickname, May Two-Four.",
+    "example": "\"Grab a two-four for the cottage.\""
+  },
+  {
+    "term": "Patio Season",
+    "slug": "patio-season",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Toronto English",
+    "definition": "The warm months when Toronto's bars and restaurants open outdoor seating — a city-wide event after a long winter.",
+    "example": "\"First warm Friday. Patio season is officially here.\""
+  },
+  {
+    "term": "The Ex",
+    "slug": "the-ex",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Toronto English",
+    "definition": "The Canadian National Exhibition (CNE) — the end-of-summer fair at Exhibition Place, held since 1879.",
+    "example": "\"We're hitting the Ex for Tiny Tom donuts.\""
+  },
+  {
+    "term": "Jurassic Park",
+    "slug": "jurassic-park",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Raptors fan culture",
+    "definition": "The outdoor fan zone outside Scotiabank Arena where Raptors fans gather to watch games, famous during the 2019 championship run.",
+    "example": "\"Couldn't get tickets, so we watched it in Jurassic Park.\""
+  },
+  {
+    "term": "Toque",
+    "slug": "toque",
+    "categories": [
+      "Culture & Sports"
+    ],
+    "origin": "Canadian English, from French",
+    "definition": "A knit winter hat — what Americans call a beanie. Rhymes with \"kook.\"",
+    "example": "\"It's minus twenty, wear your toque.\""
+  },
+  {
+    "term": "Loonie",
+    "slug": "loonie",
+    "categories": [
+      "Money"
+    ],
+    "origin": "Canadian English",
+    "definition": "The Canadian $1 coin (introduced 1987), named for the loon on it — and a nickname for the Canadian dollar itself.",
+    "example": "\"Lend me a loonie for the machine.\""
+  },
+  {
+    "term": "Toonie",
+    "slug": "toonie",
+    "categories": [
+      "Money"
+    ],
+    "origin": "Canadian English",
+    "definition": "The Canadian $2 coin, introduced in 1996.",
+    "example": "\"Parking's a toonie an hour.\""
+  },
+  {
+    "term": "Hustle",
+    "slug": "hustle",
+    "categories": [
+      "Money"
+    ],
+    "origin": "North American slang",
+    "definition": "Working hard to make money — often several jobs or a side business. Also used as a verb: \"hustling.\"",
+    "example": "\"School, two jobs and a clothing brand — that's the hustle.\""
+  },
+  {
+    "term": "Presto",
+    "slug": "presto",
+    "categories": [
+      "Getting Around"
+    ],
+    "origin": "Toronto-area transit",
+    "definition": "The tap card used to pay fares on the TTC, GO Transit and other GTA transit.",
+    "example": "\"Tap your Presto, the streetcar's here.\""
+  },
+  {
+    "term": "The PATH",
+    "slug": "the-path",
+    "categories": [
+      "Getting Around"
+    ],
+    "origin": "Toronto English",
+    "definition": "Downtown Toronto's underground network of walkways linking office towers, malls and stations — a lifesaver in winter.",
+    "example": "\"Take the PATH from Union, you won't freeze.\""
+  },
+  {
+    "term": "Up North",
+    "slug": "up-north",
+    "categories": [
+      "Geography & Identity"
+    ],
+    "origin": "Ontario English",
+    "definition": "Anywhere north of the GTA, especially cottage country — Muskoka, Haliburton, Georgian Bay.",
+    "example": "\"We're going up north for the long weekend.\""
+  },
+  {
+    "term": "Little Jamaica",
+    "slug": "little-jamaica",
+    "categories": [
+      "Geography & Identity"
+    ],
+    "origin": "Toronto English",
+    "definition": "The Eglinton Avenue West area, long a heart of Toronto's Jamaican and Caribbean community, known for its restaurants, record shops and barbershops.",
+    "example": "\"Best jerk chicken is in Little Jamaica.\""
+  },
+  {
+    "term": "The Danforth",
+    "slug": "the-danforth",
+    "categories": [
+      "Geography & Identity"
+    ],
+    "origin": "Toronto English",
+    "definition": "Danforth Avenue in the east end, historically the centre of Toronto's Greek community (Greektown) and home of the Taste of the Danforth festival.",
+    "example": "\"Souvlaki on the Danforth after the game?\""
+  },
+  {
+    "term": "Yonge-Dundas",
+    "slug": "yonge-dundas",
+    "categories": [
+      "Geography & Identity"
+    ],
+    "origin": "Toronto English",
+    "definition": "The busy downtown intersection by the Eaton Centre and Sankofa Square (formerly Yonge-Dundas Square) — Toronto's answer to Times Square.",
+    "example": "\"Meet me at Yonge-Dundas, by the big screens.\""
   }
 ]
